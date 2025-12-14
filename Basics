@@ -1,0 +1,14 @@
+AI
+---------
+The central paradigm of AI is a shift from explicit programming (where you write the rules) to a new model where a system learns the rules from data. 
+Let's begin by dissecting the engines that power this shift.
+
+The Engines of AI: AI, Machine Learning, and Deep Learning
+---------------------------------------------------------------
+The terms AI, Machine Learning (ML), and Deep Learning (DL) are often used interchangeably, but for an engineer, it is crucial to understand their precise, nested relationship.
+
+Artificial Intelligence (AI): This is the broadest and oldest field, representing the overall vision of creating machines that can perform tasks requiring human intelligence. This includes everything from rule-based systems to modern learning-based approaches.
+
+Machine Learning (ML): This is the primary engine of modern AI. ML is a subfield of AI where instead of being explicitly programmed with rules, a system is trained on a large amount of data to learn to find patterns and make predictions. This is where the "learning" happens.
+
+Deep Learning (DL): This is a specialized and powerful subfield of ML that uses complex, multi-layered 'Artificial Neural Networks', which are loosely inspired by the structure of the human brain. Deep Learning has proven to be exceptionally effective at finding very subtle and complex patterns in massive, unstructured datasets like images, audio, and natural language text.
